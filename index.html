@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alexander Armstrong: cloud computing student, Toronto</title>
+  <meta name="description" content="Alexander Armstrong, Cloud Computing Technologies student at George Brown Polytechnic. Resume, projects and education.">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="page">
+    <aside class="rail">
+      <a class="rail-name" href="#about">Alexander<br>Armstrong</a>
+      <p class="rail-role">Cloud computing student<br>Toronto, ON</p>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+      </nav>
+      <div class="rail-contact">
+        <a class="button" href="assets/docs/Alexander-Armstrong-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        <a href="mailto:alex03@me.com">alex03@me.com</a>
+        <a href="https://github.com/Jackdawss" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </aside>
+
+    <main id="main">
+      <!-- 1. PROFILE -->
+      <section id="about" class="about">
+        <h1 class="visually-hidden">Alexander Armstrong</h1>
+        <p class="lead">I'm studying Cloud Computing Technologies at George Brown Polytechnic, after a BSc in Computer Science at Western University and three summers as a cloud engineering co-op at RBC.</p>
+        <div class="about-body">
+          <p>At RBC I deployed and tested applications across more than one cloud provider, and wrote Python scripts that pulled deployment numbers into a report my managers used in their weekly meetings.</p>
+          <p>At home I run a small server: a Gitea instance for my code, a PostgreSQL database and a TrueNAS box with a GPU. I'm after a cloud, DevOps or platform role where I'd be looking after systems like these, only bigger.</p>
+        </div>
+        <dl class="glance">
+          <div><dt>Studying</dt><dd>Cloud Computing Technologies, George Brown Polytechnic</dd></div>
+          <div><dt>Degree</dt><dd>BSc Computer Science, Western University, 2026</dd></div>
+          <div><dt>Experience</dt><dd>Cloud Engineer co-op, RBC, summers 2023 to 2025</dd></div>
+        </dl>
+        <!-- Optional photo: save it as assets/photo.jpg and uncomment.
+        <img class="portrait" src="assets/photo.jpg" alt="Alexander Armstrong"> -->
+      </section>
+
+      <!-- 2. SKILLS (RESUME) -->
+      <section id="experience">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">May–Aug 2023, 2024, 2025</p>
+            <h3>Cloud Engineer, Co-op</h3>
+            <p class="org">Royal Bank of Canada, Toronto</p>
+            <ul>
+              <li>Deployed and tested cloud applications in a multi-cloud environment.</li>
+              <li>Tracked deployment data in Python and turned it into the weekly productivity report for senior management.</li>
+            </ul>
+          </li>
+          <li>
+            <p class="when">2021 – now</p>
+            <h3>Volunteer Python tutor</h3>
+            <p>Help business and engineering students at university and college get through the Python parts of their computer science courses.</p>
+          </li>
+          <li>
+            <p class="when">2021 – 2022</p>
+            <h3>Lifeguard and swim instructor</h3>
+            <p class="org">City of Toronto</p>
+            <p>Ran lessons for every age group and wrote the daily lesson plans.</p>
+          </li>
+          <li>
+            <p class="when">2020</p>
+            <h3>Computer science practicum</h3>
+            <p class="org">Maple Leaf Sports &amp; Entertainment</p>
+            <p>Built a sports trivia app that ran between periods at Leafs and Raptors games.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 3. WORK SAMPLES -->
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <article class="project">
+          <header class="project-head">
+            <h3>Prerequisite Checker</h3>
+            <p class="stack">TypeScript · React · Electron · Jest</p>
+          </header>
+          <p>A capstone project for CS 4470 at Western, built by a team of four. It's a desktop app for academic advisors and faculty heads: they load student transcripts and it checks whether each student meets the prerequisites for a course.</p>
+          <p>My part was the student database and the transcript import:</p>
+          <ol class="flow" aria-label="How the transcript import works">
+            <li><span>Upload</span>A PDF holding one or many students' transcripts</li>
+            <li><span>Extract</span>Pull the text out and reject empty or damaged files</li>
+            <li><span>Split</span>Cut it into one record per student by student ID, including redacted copies with part of the ID hidden</li>
+            <li><span>Store</span>Save each student to the app's database for the prerequisite check</li>
+          </ol>
+          <p>I also wrote the tests and documentation for my parts, and did some testing on the finished app as a whole.</p>
+          <p class="project-link"><a href="https://github.com/ethantiger/CS4470-prereq-checker" target="_blank" rel="noopener">See the code on GitHub</a></p>
+        </article>
+
+        <article class="project">
+          <header class="project-head">
+            <h3>Traffic accident severity</h3>
+            <p class="stack">Python · Jupyter · decision trees</p>
+          </header>
+          <p>My final project for DATASCI 3000 (Intro to Machine Learning) at Western. A Jupyter notebook that predicts how severe a traffic accident will be, with a decision-tree model, date-feature extraction and heatmaps of the data.</p>
+          <p class="project-link"><a href="https://github.com/Jackdawss/datascI3000_final" target="_blank" rel="noopener">See the code on GitHub</a></p>
+        </article>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <table class="skills">
+          <tr><th scope="row">Languages</th><td>Python, C, Java, JavaScript, TypeScript, SQL</td></tr>
+          <tr><th scope="row">Cloud and ops</th><td>Multi-cloud deployment and testing, Linux, TrueNAS, Gitea</td></tr>
+          <tr><th scope="row">Data</th><td>PostgreSQL, Jupyter, decision-tree models</td></tr>
+          <tr><th scope="row">Process</th><td>Git and pull requests, Jest, pytest, Jira, Slack, requirements and test planning</td></tr>
+        </table>
+        <p><a class="button" href="assets/docs/Alexander-Armstrong-Resume.pdf" target="_blank" rel="noopener">Download the full resume (PDF)</a></p>
+      </section>
+
+      <!-- 4. EDUCATION & ACKNOWLEDGEMENTS -->
+      <section id="education">
+        <h2>Education and awards</h2>
+        <div class="cols">
+          <div>
+            <h3 class="label">Schools</h3>
+            <dl class="entries">
+              <dt>Cloud Computing Technologies, postgraduate certificate <span>George Brown Polytechnic, Toronto</span></dt>
+              <dd class="when">2026 – now</dd>
+
+              <dt>BSc, Computer Science <span>Western University, London ON</span></dt>
+              <dd class="when">2021 – 2026</dd>
+              <dd>Courses closest to cloud work: Computer Networks, Operating Systems, Databases I and II, Software Maintenance and Configuration Management, Specification, Testing and Quality, Software Project Management, Requirements Engineering.</dd>
+
+              <dt>Ontario Secondary School Diploma</dt>
+              <dd class="when">2021</dd>
+            </dl>
+          </div>
+          <div>
+            <h3 class="label">Awards and memberships</h3>
+            <ul class="list">
+              <li>Western Admission Scholarship, 2021</li>
+              <li>Certificate of Distinction, Cayley Math Contest (University of Waterloo). Top 15% in Canada.</li>
+              <li>Mensa Canada member since 2015</li>
+            </ul>
+            <h3 class="label">Documents</h3>
+            <ul class="list">
+              <li><a href="assets/docs/Alexander-Armstrong-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+              <li>References available on request</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <span>Alexander Armstrong, Toronto, 2026</span>
+        <a href="mailto:alex03@me.com">alex03@me.com</a>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Highlight the nav link for the section on screen.
+    const links = [...document.querySelectorAll('.rail nav a')];
+    const sections = [...document.querySelectorAll('main section[id]')];
+    function markCurrent() {
+      const line = innerHeight * 0.35;
+      let current = sections[0];
+      for (const s of sections) if (s.getBoundingClientRect().top <= line) current = s;
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) current = sections.at(-1);
+      links.forEach(a => a.toggleAttribute('aria-current', a.hash === '#' + current.id));
+    }
+    addEventListener('scroll', markCurrent, { passive: true });
+    addEventListener('resize', markCurrent);
+    markCurrent();
+  </script>
+</body>
+</html>
